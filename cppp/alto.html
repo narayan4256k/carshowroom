@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <style>
+    /* Define your CSS styles here */
+    h1 {
+      color: #333;
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+    }
+
+    h2 {
+      color: #555;
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+    }
+
+    h3 {
+      color: #777;
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+    }
+
+    video {
+      display: block;
+      margin: 0 auto; /* Fix here */
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    center {
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Alto</h1>
+  <center>
+    <!-- Use the video tag for the Alto video -->
+    <video width="500" height="300" controls>
+      <source src="alto.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video><br>
+  </center>
+  <h3>Price: Rs.3.99 - 5.96 Lakh</h3><br>
+  <h2>Alto K10 Specs, Features, and Price</h2>
+  <center>The Maruti Alto K10 has 1 Petrol Engine and 1 CNG Engine on offer.<br>
+    The Petrol engine is 998 cc while the CNG engine is 998 cc.<br>
+    It is available with Manual & Automatic transmission. Depending upon the<br>
+    variant and fuel type, the Alto K10 has a mileage of 24.39 kmpl to 33.85 km/kg.<br>
+    The Alto K10 is a 5 seater 3 cylinder car and has length</center>
+  <script>
+    // JavaScript to add advanced design
+    let video = document.querySelector("video");
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+
+</html>

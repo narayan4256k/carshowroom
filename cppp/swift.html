@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.8); /* Adding a semi-transparent white background */
+      border-radius: 10px; /* Adding rounded corners */
+    }
+  </style>
+</head>
+<body>
+  <h1>Swift</h1>
+  <div class="container">
+    <video src="swift.mp4" controls height="300" width="500"></video>
+    <h3>Price: Rs. 5.99 - 9.03 Lakh</h3>
+  </div>
+  <h2>Swift Specs, Features, and Price</h2>
+  <p>The Swift comes with a Petrol engine of 1197 cc and a CNG engine of 1197 cc.<br>
+  It is available with Manual & Automatic transmission. Depending upon the variant and fuel type,<br>
+  the Swift has a mileage of 22.38 kmpl to 30.9 km/kg. The Swift is a 5-seater 4-cylinder <br>
+  car with a length of 3845mm, width of 1735mm, and a wheelbase of 2450mm.</p><br>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

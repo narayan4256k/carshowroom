@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: url('sdd.jpg') no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+        }
+
+        .login-container {
+            width: 400px; /* Increase the width of the login container */
+            margin: 50px auto; /* Maintain the center alignment */
+            text-align: center;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: rgba(255, 255, 255, 0.8); /* Add a transparent background */
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #0074D9;
+            color: #fff;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-container">
+        <h2>Login</h2>
+        <form action="process-login.php" method="post" onsubmit="return validateForm()">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <!-- Add Login button -->
+            <input type="submit" value="Log In"><br><br>
+
+            <!-- Remove Mobile Number and OTP fields and buttons -->
+        </form>
+    </div>
+
+    <script>
+        function validateForm() {
+            var username = document.getElementById("username").value;
+
+            // Your validation condition (e.g., checking if the username meets certain criteria)
+            if (username.length < 5) {
+                alert("Username must be at least 5 characters long.");
+                return false; // Prevent the form from submitting
+            }
+
+            // Redirect to 2006.html if the username is valid
+            window.location.href = "logo.html";
+            return false; // Prevent the form from submitting
+        }
+    </script>
+</body>
+
+</html>

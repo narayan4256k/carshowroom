@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+	body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>ertiga </h1>
+  <div class="container">
+    <video controls width="500" height="300">
+      <source src="ertiga.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Price: Rs. 5.54 - 7.42 Lakh</h3>
+  </div>
+  <h2>ertiga Specs, Features, and Price</h2>
+  <p>The Maruti Ertiga has 1 Petrol Engine and 1 CNG Engine on offer. The Petrol engine is 1462 cc while the CNG engine is 1462 cc . It is available with Automatic & Manual transmission.Depending upon the variant and fuel type the Ertiga has a mileage of 20.3 kmpl to 26.11 km/kg . The Ertiga is a 7 seater 4 cylinder car and has length of 4395 mm, width of 1735 mm and a wheelbase of 2380.<br></p>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

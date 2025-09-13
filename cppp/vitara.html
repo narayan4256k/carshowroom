@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <h1>Vitara</h1>
+  <div class="container">
+    <video controls width="500" height="300">
+      <source src="vitara.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Price: Rs. 10.70 - 19.20 Lakh</h3>
+  </div>
+  <h2>Vitara Specs, Features, and Price</h2>
+  <p>Suzuki Vitara ist ein Geländewagen des japanischen Automobil-, Motorrad- und Marineproduzenten Suzuki. Er wurde ab Sommer 1988 in Deutschland parallel zum weiterhin angebotenen Samurai als Dreitürer mit kurzem Radstand eingeführt, war als Cabrio oder mit Stahldach erhältlich und besaß einen 1,6-Liter-Vierzylinder-Ottomotor.</p>
+  <p>Im Herbst 1990 ergänzte Suzuki diese Version mit einer fünftürigen Variante mit 28 cm längerem Radstand, welche auch als Vitara Long bezeichnet wurde. Von dessen 16-Ventil-Ottomotor mit 71 kW (97 PS) profitierte ab 1995 auch der Dreitürer.</p>
+  <p>Der Fünftürer war ab diesem Baujahr wahlweise mit einem 2,0-Liter-V6-Ottomotor mit 100 kW (136 PS) erhältlich, dessen Sicherheitsausstattung zwei Airbags umfasste.</p>
+  <p>Anfang 1996 stellte Suzuki den benzingetriebenen Fünftürern einen Turbodiesel mit 2,0 Liter Hubraum zur Seite, der zunächst nur mit Automatik erhältlich war. Im selben Jahr erhielten auch die Zweitürer zwei Frontairbags.</p>
+  <p>1997 erstarkte der Turbodiesel dank Ladeluftkühler auf 65 kW (88 PS) und war wahlweise auch mit manuellem Schaltgetriebe erhältlich. Den Dreitürer gab es ab sofort auch mit 2,0-Liter-Vierzylinder-Ottomotor mit 97 kW (132 PS).</p>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

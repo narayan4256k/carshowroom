@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Celerio</h1>
+  <div class="container">
+    <video controls width="500" height="300">
+      <source src="celerio.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Price: Rs. 5.37 - 7.14 Lakh</h3>
+  </div>
+  <h2>Celerio Specs, Features, and Price</h2>
+  <p>The Suzuki Celerio is a hatchback city car produced by the Japanese manufacturer Suzuki since 2008. <br>
+  Originally a rebadged Alto/A-Star city car for some markets, the Celerio was made as a global <br>
+  nameplate and a standalone model replacing the A-Star in 2014. Suzuki unveiled the second-generation Celerio <br>
+  at the Auto Expo 2014 in India, after being previewed as the A:Wind concept model at the Thailand International<br>
+  Motor Expo in November 2013. The third-generation model was unveiled in November 2021. In 2023, the third-generation<br>
+  model was also marketed by Toyota in African markets as the Toyota Vitz.</p>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

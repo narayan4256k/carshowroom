@@ -1,0 +1,84 @@
+.previous {
+    background-color: #f1f1f1;
+    color: black;
+    font-size: 25px;
+    border-radius: 500px;
+  }
+.previous:hover{
+    font-size: 30px;
+}  
+a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px 16px;
+  }
+  body
+  {
+    background-image: url('https://img.freepik.com/premium-photo/front-view-generic-brandless-modern-sport-car-black_110488-503.jpg?w=996');
+    background-repeat: no-repeat;
+    background-attachment: fixed;  
+    background-size: cover;
+    animation: animatezoom 1s;
+  }
+
+  @keyframes animatezoom {
+    from {transform: scale(0.75)} 
+    to {transform: scale(1)}
+  }
+  div.card {
+    width: 400px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align:  center;
+    color: #333;
+    background-color: aliceblue;
+    border-radius: 20px;
+    flex: 1; /* Distribute available space equally among the polaroids */
+    margin: 10px;  
+    margin-bottom: 20px;
+    margin-top: 20px;
+    opacity:70%;
+    overflow: hidden; /* Ensure content does not overflow when zoomed */
+    transition: transform 0.3s ease; /* Add transition effect for smooth zoom */
+    height: 300px;
+    
+  }
+
+.card:hover {
+    transform: scale(1.1); /* Scale up by 10% when hovered */
+    opacity:90%;
+}
+  
+.card-container {
+    width: fit-content;
+    font-size: 20px;
+    display: flex; /* Use flexbox to display items horizontally */  
+    flex-wrap: wrap; /* If you want to wrap cards to the next line on small screens */
+    justify-content: center; /* Center the cards within the container */
+    align-items: center; /* Align items vertically */
+    gap: 20px;
+
+}
+
+  div.container {
+    padding: 10px;
+    padding-top: 40px;
+    width: fit-content;
+    height: 100px;
+    
+  }
+  .animate1 {
+   
+    animation: animatezoom 2s;
+  }
+  
+  @-webkit-keyframes animatezoom {
+    from {-webkit-transform: scale(0)} 
+    to {-webkit-transform: scale(1)}
+  }
+    
+  @keyframes animatezoom {
+    from {transform: scale(0)} 
+    to {transform: scale(1)}
+  }
+
+

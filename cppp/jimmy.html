@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <h1>Jimny</h1>
+  <div class="container">
+    <video controls width="500" height="300">
+      <source src="jummy.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Price: Rs. 12.74 - 15.05 Lakh</h3>
+  </div>
+  <h2>Jimny Specs, Features, and Price</h2>
+  <p>2018 präsentierte Suzuki eine neue Generation des Jimny. Als erstes kam er im Juli 2018 in Japan auf den Markt, der europäische Markt folgte am 27. Oktober 2018. In Japan existiert zudem eine Kei-Car-Variante mit geringeren Abmessungen. Eine Cabrioversion wird nicht mehr angeboten. Seit Oktober 2021 gibt es den Jimny in den EU-Märkten nur noch in einer Nutzfahrzeugvariante in der Zulassungsklasse N1 mit Trenngitter zum Laderaum sowie ohne Seiten- und Kopfairbags. Außerdem wurde die Sitzanzahl auf zwei reduziert, denn in Nutzfahrzeugen (Fahrzeugen für den Transport von Gütern) muss mehr Platz für den Transport von Gütern vorhanden sein als für den Personentransport.</p>
+  <p>Im Januar 2023 präsentierte Maruti Suzuki auf der Auto Expo eine fünftürige Version. Der Radstand beträgt hier 2.590 mm, die Gesamtlänge 3.985 mm. Diese Version bleibt vorerst den Märkten in Indien, Afrika, Australien und Lateinamerika vorbehalten.</p>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

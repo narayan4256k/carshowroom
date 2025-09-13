@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <h1>XL6</h1>
+  <div class="container">
+    <video controls width="500" height="300">
+      <source src="XL16s.mp4s" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Price: Rs. 11.56 - 14.82 Lakh</h3>
+  </div>
+  <h2>XL6 Specs, Features, and Price</h2>
+  <p><center>The XL6 is known for its stunning design and features, making it a top choice for many customers.<br>
+  With a powerful engine and a spacious interior, the XL6 offers both performance and comfort. Its price ranges from<br>
+  Rs. 11.56 Lakh to Rs. 14.82 Lakh, providing options for various budgets.</center></p><br>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

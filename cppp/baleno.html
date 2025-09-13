@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Baleno</h1>
+  <div class="container">
+    <video controls width="500" height="300">
+      <source src="beleno.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Price: Rs. 6.61 - 9.88 Lakh</h3>
+  </div>
+  <h2>Baleno Specs, Features, and Price</h2>
+  <p>The Maruti Suzuki Baleno is a Hatchback available in 7 attractive colors: Luxe Beige, Pearl Midnight Black, Grandeur Grey, Opulent Red, Arctic White, Splendid Silver, and Nexa Blue. There are 22 images in total, including 9 exterior images, 6 interior images showcasing Baleno in different color variants. You can also get a closer look at Baleno by accessing the 360-degree view. These images provide a comprehensive view of the Maruti Suzuki Baleno, highlighting its design and features. Take advantage of our detailed photo gallery to explore every detail of Baleno and make an informed decision before making your purchase.</p>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

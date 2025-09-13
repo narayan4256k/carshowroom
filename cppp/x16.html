@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    img {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for image and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <h1>XL6</h1>
+  <div class "container">
+    <img src="x16.jpg" alt="XL6 Image" height="300" width="500">
+    <h3>Price: Rs. 11.56 - 14.82 Lakh</h3>
+  </div>
+  <h2>XL6 Specs, Features, and Price</h2>
+  <p>The XL6 is known for its stunning design and features, making it a top choice for many customers. With a powerful engine and a spacious interior, the XL6 offers both performance and comfort. Its price ranges from Rs. 11.56 Lakh to Rs. 14.82 Lakh, providing options for various budgets.</p>
+
+  <script>
+    // JavaScript for image zoom effect
+    let img = document.querySelector("img");
+
+    img.addEventListener("mouseover", () => {
+      img.style.transform = "scale(1.1)";
+    });
+
+    img.addEventListener("mouseout", () => {
+      img.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

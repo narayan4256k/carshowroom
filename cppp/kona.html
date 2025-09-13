@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    img {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for image and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>kona</h1>
+  <div class="container">
+    <img src="kona.jpg" alt="kona Image" height="300" width="500">
+    <h3>Price: Rs. 6.61 - 9.88 Lakh</h3>
+  </div>
+  <h2>kona Specs, Features, and Price</h2>
+  <p>Propelling the Kona EV is a 39.2kWh battery pack paired with an electric motor that sends power to the front wheels. The output of the electric SUV stands at 134bhp and 395Nm of torque. The model has a claimed range of 452km on a single full charge.
+    
+  </p>
+
+  <script>
+    // JavaScript for image zoom effect
+    let img = document.querySelector("img");
+
+    img.addEventListener("mouseover", () => {
+      img.style.transform = "scale(1.1)";
+    });
+
+    img.addEventListener("mouseout", () => {
+      img.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

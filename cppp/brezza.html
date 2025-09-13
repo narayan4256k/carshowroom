@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Brezza</h1>
+  <div class="container">
+    <video controls width="500" height="300">
+      <source src="brezza.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Price: Rs. 5.37 - 7.14 Lakh</h3>
+  </div>
+  <h2>Introduction to the Brezza Model</h2>
+  <p>In the original Vitara model, the name "Vitara" is derived from the English word "vital," as in "vitality,"<br>
+  while the name "Brezza" means "breeze" in Italian. The Suzuki Brezza (known as Vitara Brezza for the first<br>
+  generation) is a subcompact crossover SUV from Suzuki and manufactured by Maruti Suzuki in India. The Brezza is the<br>
+  first Suzuki-branded car which was fully developed in India. The model was designed as a smaller alternative to the global <br>
+  market Vitara and targeted to young audiences. It is only available for right-hand drive emerging markets in Asia and Africa.<br>
+  The first-generation model was also marketed by Toyota as the Toyota Urban Cruiser between 2020 and 2022.</p>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

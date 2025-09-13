@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Wagon R</h1>
+  <div class="container">
+    <video controls width="500" height="300">
+      <source src="wegnor.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Price: Rs. 5.54 - 7.42 Lakh</h3>
+  </div>
+  <h2>Wagon R Specs, Features, and Price</h2>
+  <p>The Suzuki Wagon R is a kei car manufactured and marketed by Suzuki since 1993. <br>
+  The R in the name stands for Revolution and Relaxation. The Wagon R uses a "tall wagon" configuration<br>
+  to maximize cabin space within kei car dimensional restrictions. The Wagon R is also sold by Mazda as <br>
+  the AZ-Wagon from 1994 to 2012 and as the Flair from 2012.<br>
+  The Wagon R has been the best-selling kei car in Japan since 2003. In 2008, Suzuki produced its three-millionth Wagon R.<br>
+  Sales reached 5 million at the end of February 2010.<br></p>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

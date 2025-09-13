@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('suzaki.jpg'); /* Add the background image URL here */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      font-size: 36px;
+    }
+    h2 {
+      color: #555;
+      font-size: 24px;
+    }
+    h3 {
+      color: #777;
+      font-size: 18px;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      border: 2px solid #333;
+      box-shadow: 5px 5px 10px #888;
+      transition: transform 0.5s;
+    }
+
+    /* Container for video and text */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <h1>Fronx</h1>
+  <div class="container">
+    <video controls width="500" height="300">
+      <source src="Fronx.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Price: Rs. 7.46 - 13.13 Lakh</h3>
+  </div>
+  <h2>Fronx Features and Price</h2>
+  <p><center>The Fronx is a versatile vehicle known for its impressive features and performance. <br>
+  It is available with both Petrol engines (1197 cc and 998 cc) and a CNG engine (1197 cc). <br>
+  You can choose between Manual and Automatic transmissions. Depending on the variant and fuel type,<br> 
+  the Fronx offers a mileage ranging from 20.01 kmpl to 28.51 km/kg. This 5-seater car is powered<br>
+  by a 3-cylinder engine, making it a popular choice for many buyers.</center></p><br>
+
+  <script>
+    // JavaScript for video zoom effect
+    let video = document.querySelector("video");
+
+    video.addEventListener("mouseover", () => {
+      video.style.transform = "scale(1.1)";
+    });
+
+    video.addEventListener("mouseout", () => {
+      video.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>

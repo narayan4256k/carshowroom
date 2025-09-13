@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Car Showroom</title>
+    <style>
+        /* Common styles for both HTML files */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+        }
+
+        /* Add other common styles here */
+
+        /* Styles from the first HTML file */
+        header {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        nav {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            padding: 10px 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            background-color: #ddd;
+        }
+
+        section {
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .car {
+            width: 300px;
+            margin-bottom: 20px;
+            padding: 10px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .car img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .car h2 {
+            font-size: 24px;
+            margin-top: 10px;
+        }
+
+        .car p {
+            font-size: 16px;
+            margin-top: 5px;
+            color: #888;
+        }
+
+        .login-button, .contact-button, .search-button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .login-button:hover, .contact-button:hover, .search-button:hover {
+            background-color: #45a049;
+        }
+
+        /* Styles from the second HTML file */
+        .search-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .search-input {
+            padding: 8px;
+            width: 200px;
+        }
+
+        .car-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .car-card {
+            margin: 10px;
+            padding: 10px;
+            background-color: #fff;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        .car-image {
+            width: 350px;
+            height: 200px;
+            border: 1px solid #ddd;
+            margin-bottom: 10px;
+        }
+
+        .car-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .car-price {
+            margin-bottom: 10px;
+        }
+
+        .back-button {
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Virtual Car Showroom</h1>
+        <nav>
+           
+            <a href="feedback.html" class="feedback-button">Feedback</a>
+           
+            <a href="contact.html" class="contact-button">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="search-container">
+        <input type="text" class="search-input" placeholder="Search...">
+        <button class="search-button">Search</button>
+    </div>
+
+    <div class="car-container">
+        <div class="car-container">
+            <div class="car-card">
+                <a href="2006.html" target="frame2">
+                    <img src="suzuki.jpg" alt="Suzuki Image" class="car-image">
+                </a>
+                <div class="car-title">Maruti Suzuki</div>
+              
+            </div>
+    
+            <div class="car-card">
+                <a href="hundai.html" target="frame2">
+                    <img src="hundai.jpg" alt="Hyundai Image" class="car-image">
+                </a>
+                <div class="car-title">Hyundai</div>
+                
+            </div>
+    
+            <div class="car-card">
+                <a href="tata.html" target="frame2">
+                    <img src="tata.jpg" alt="Tata Image" class="car-image">
+                </a>
+                <div class="car-title">Tata</div>
+            </div>
+    
+            <div class="car-card">
+                <a href="renault.html" target="frame2">
+                    <img src="renault.jpg" alt="Renault Image" class="car-image">
+                </a>
+                <div class="car-title">Renault</div>
+            </div>
+    
+            <div class="car-card">
+                <a href="kia.html" target="frame2">
+                    <img src="kia.jpg" alt="Kia Image" class="car-image">
+                </a>
+                <div class="car-title">KIA</div>
+            </div>
+    
+            <div class="car-card">
+                <a href="toyota.html" target="frame2">
+                    <img src="toyota.jpg" alt="Toyota Image" class="car-image">
+                </a>
+                <div class="car-title">Toyota</div>
+            </div>
+    
+            <div class="car-card">
+                <a href="skoda.html" target="frame2">
+                    <img src="skoda.jpg" alt="Skoda Image" class="car-image">
+                </a>
+                <div class="car-title">Skoda</div>
+            </div>
+    
+            <div class="car-card">
+                <a href="mahindra.html" target="frame2">
+                    <img src="mahindra.jpg" alt="Mahindra Image" class="car-image">
+                </a>
+                <div class="car-title">Mahindra</div>
+            </div>
+        </div>
+    
+    </div>
+
+    <div class="back-button">
+        <a href="login.html" target="frame2">Logout</a>
+    </div>
+</body>
+</html>
